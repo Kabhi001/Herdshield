@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing and coverage
+coverage/
+.pytest_cache/
+
+# Production builds
+dist/
+build/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.env
+.env.local
+.env.*.local
+
+# ML & Cache directories
+.keras_cache/
+.mpl_cache/
+.matplotlib/
+
+# Local database & transient uploads
+database/herdshield.db
+backend/uploads/originals/*
+!backend/uploads/originals/.gitkeep
+backend/uploads/gradcam/*
+!backend/uploads/gradcam/.gitkeep
+
+# Logs & System files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
